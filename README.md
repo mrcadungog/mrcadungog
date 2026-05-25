@@ -46,7 +46,7 @@ A comprehensive fleet management system covering repair requests, trip logs, fue
 ## 💼 About Me
 
 - 🏢 Warehouse Manager at **Grand Majesty Pharmaceutical, Inc.** (GMPI)
-- 🛠️ Self-taught developer — building tools that actually get used every day
+- 🛠️ Not a developer — just someone who refuses to do things manually
 - 🎯 Focus: internal operations systems, process automation, zero-cost infrastructure
 - 📍 Cebu, Philippines
 
